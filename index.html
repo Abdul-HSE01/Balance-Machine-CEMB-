@@ -28,15 +28,14 @@
     .brand { display: flex; align-items: center; gap: 12px; font-size: .88rem; font-weight: 760; letter-spacing: .075em; text-decoration: none; }
     .brand-mark { display: grid; width: 40px; height: 40px; place-items: center; border: 1px solid #ffffff3d; border-radius: 12px; background: #ffffff12; color: #8bc6ff; font-size: 1rem; }
     .header-label { color: #c4cfde; font-size: .82rem; }
-    .hero { position: relative; overflow: hidden; color: #fff; background-color: #10243f; background-image: linear-gradient(90deg, rgba(8, 24, 45, .90) 0%, rgba(12, 39, 68, .75) 48%, rgba(10, 34, 60, .40) 100%), url("Image.jpg"); background-position: center 43%; background-size: cover; }
-    .hero::after { position: absolute; width: 450px; height: 450px; right: -120px; top: -260px; border: 1px solid #ffffff20; border-radius: 50%; box-shadow: 0 0 0 42px #ffffff08, 0 0 0 84px #ffffff06; content: ""; }
+    .hero { position: relative; overflow: hidden; color: #fff; background-color: #10243f; }
     .hero-inner { position: relative; z-index: 1; width: min(1120px, calc(100% - 40px)); margin: auto; padding: 78px 0 82px; }
     .eyebrow { display: flex; align-items: center; gap: 9px; color: #b8dcff; font-size: .74rem; font-weight: 750; letter-spacing: .16em; text-transform: uppercase; }
     .eyebrow::before { width: 22px; height: 2px; background: #70bdff; content: ""; }
-    h1 { max-width: 760px; margin: 17px 0 14px; font-size: clamp(2.35rem, 6vw, 4.25rem); letter-spacing: -.055em; line-height: 1.04; text-shadow: 0 2px 20px #06142655; }
-    .hero p { max-width: 650px; margin: 0; color: #e0ebf7; font-size: clamp(1rem, 2vw, 1.12rem); line-height: 1.75; text-shadow: 0 1px 12px #06142677; }
+    h1 { max-width: 760px; margin: 17px 0 14px; font-size: clamp(2.35rem, 6vw, 4.25rem); letter-spacing: -.055em; line-height: 1.04; }
+    .hero p { max-width: 650px; margin: 0; color: #e0ebf7; font-size: clamp(1rem, 2vw, 1.12rem); line-height: 1.75; }
     .hero-meta { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 27px; }
-    .meta-chip { padding: 8px 12px; border: 1px solid #ffffff45; border-radius: 999px; background: #081b30a8; color: #edf6ff; font-size: .8rem; backdrop-filter: blur(8px); }
+    .meta-chip { padding: 8px 12px; border: 1px solid #ffffff45; border-radius: 999px; background: #081b30a8; color: #edf6ff; font-size: .8rem; }
     main { padding: 38px 0 60px; }
     .section-heading { display: flex; justify-content: space-between; align-items: end; gap: 22px; margin-bottom: 20px; }
     .section-heading h2 { margin: 0; font-size: clamp(1.35rem, 3vw, 1.75rem); letter-spacing: -.035em; }
@@ -49,16 +48,16 @@
     .search:focus { border-color: #82b8f3; box-shadow: 0 0 0 3px #1769d21a; }
     .toolbar-note { color: var(--muted); font-size: .82rem; white-space: nowrap; }
     .documents { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 15px; }
-    .document { display: flex; min-height: 142px; flex-direction: column; padding: 19px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); box-shadow: 0 3px 12px #18345608; transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease; }
+    .document { display: flex; min-height: 142px; flex-direction: column; padding: 19px; border: 1px solid var(--line); border-radius: 15px; background: var(--paper); box-shadow: 0 3px 12px #18345608; }
     .document:hover { transform: translateY(-2px); border-color: #c7d9ee; box-shadow: var(--shadow); }
     .doc-top { display: flex; align-items: flex-start; gap: 13px; }
-    .pdf-icon { display: grid; flex: 0 0 42px; height: 46px; place-items: center; border: 1px solid #ffe1df; border-radius: 11px; background: #fff5f4; color: #d34b45; font-size: .64rem; font-weight: 850; letter-spacing: .06em; }
+    .pdf-icon { display: grid; flex: 0 0 42px; height: 46px; place-items: center; border: 1px solid #ffe1df; border-radius: 11px; background: #fff5f4; color: #d34b45; font-size: .64rem; font-weight: 800; }
     .doc-copy { min-width: 0; flex: 1; }
     .doc-copy h3 { margin: 1px 0 5px; font-size: .98rem; line-height: 1.42; }
     .doc-copy p { margin: 0; color: var(--muted); font-size: .82rem; line-height: 1.5; }
     .doc-category { display: inline-block; margin-top: 10px; color: #58708e; font-size: .72rem; font-weight: 700; letter-spacing: .035em; text-transform: uppercase; }
     .doc-actions { display: flex; gap: 9px; margin: 16px 0 0 55px; }
-    .action { display: inline-flex; min-height: 34px; align-items: center; justify-content: center; gap: 6px; padding: 7px 11px; border: 1px solid #dce6f1; border-radius: 8px; color: #315174; font-size: .78rem; font-weight: 700; text-decoration: none; transition: background .15s ease, border-color .15s ease; }
+    .action { display: inline-flex; min-height: 34px; align-items: center; justify-content: center; gap: 6px; padding: 7px 11px; border: 1px solid #dce6f1; border-radius: 8px; color: #315174; font-size: .78rem; font-weight: 700; text-decoration: none; }
     .action:hover, .action:focus-visible { border-color: #a9c7e9; background: #f2f7fd; outline: none; }
     .action.primary { border-color: var(--blue); background: var(--blue); color: #fff; }
     .action.primary:hover, .action.primary:focus-visible { border-color: #0e55b1; background: #0e55b1; }
@@ -72,7 +71,6 @@
       .header-inner, main, .footer-inner, .hero-inner { width: min(100% - 30px, 540px); }
       .header-inner { min-height: 66px; }
       .header-label { display: none; }
-      .hero { background-position: 55% center; }
       .hero-inner { padding: 58px 0 62px; }
       main { padding-top: 30px; }
       .documents { grid-template-columns: 1fr; }
@@ -81,7 +79,6 @@
       .toolbar-note { display: none; }
       .footer-inner { flex-direction: column; }
     }
-    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
@@ -99,7 +96,7 @@
       <p>One reliable place for machine documentation. Browse the operating manual, work procedures, safety assessment, certificate and maintenance records.</p>
       <div class="hero-meta" aria-label="Document collection details">
         <span class="meta-chip">Z2000 reference materials</span>
-        <span class="meta-chip">6 PDF documents</span>
+        <span class="meta-chip">5 PDF documents</span>
         <span class="meta-chip">View online or download</span>
       </div>
     </div>
@@ -112,7 +109,7 @@
           <h2 id="library-title">Document library</h2>
           <p>Choose a document to view it in your browser or save a copy.</p>
         </div>
-        <span class="doc-count" id="doc-count" aria-live="polite">6 documents</span>
+        <span class="doc-count" id="doc-count" aria-live="polite">5 documents</span>
       </div>
       <div class="toolbar">
         <label class="search-wrap">
@@ -124,36 +121,32 @@
 
       <div class="documents" id="documents">
         <article class="document" data-search="balancing machine cemb overview equipment introduction">
-          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Balancing Machine — CEMB</h3><p>Overview and reference information for the balancing machine.</p><span class="doc-category">Machine overview</span></div></div>
+          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Balancing Machine — CEMB</h3><p>Overview and reference information for the balancing machine.</p><span class="doc-category">Equipment reference</span></div></div>
           <div class="doc-actions"><a class="action primary" href="Balancing%20machine%20_%20CEMB.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="Balancing%20machine%20_%20CEMB.pdf" download>Download</a></div>
         </article>
         <article class="document" data-search="cemb certificate certification compliance">
-          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>CEMB Certificate</h3><p>Certificate and supporting equipment documentation.</p><span class="doc-category">Certification</span></div></div>
+          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>CEMB Certificate</h3><p>Certificate and supporting equipment documentation.</p><span class="doc-category">Certificate</span></div></div>
           <div class="doc-actions"><a class="action primary" href="CEMB%20-%20Certificate.PDF" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="CEMB%20-%20Certificate.PDF" download>Download</a></div>
         </article>
         <article class="document" data-search="cemb z2000 balancing machine manual operation reference">
-          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>CEMB Z2000 Machine Manual</h3><p>Operating instructions and technical reference for the Z2000.</p><span class="doc-category">Operation manual</span></div></div>
+          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>CEMB Z2000 Machine Manual</h3><p>Operating instructions and technical reference for the Z2000 balancing machine.</p><span class="doc-category">Operating manual</span></div></div>
           <div class="doc-actions"><a class="action primary" href="CEMB_Z2000%20Balancing%20machine%20Manual.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="CEMB_Z2000%20Balancing%20machine%20Manual.pdf" download>Download</a></div>
         </article>
         <article class="document" data-search="machine operations mop method procedure work operating">
           <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Machine Operations MOP</h3><p>Method of procedure for balancing machine operations.</p><span class="doc-category">Work procedure</span></div></div>
           <div class="doc-actions"><a class="action primary" href="MOP%20for%20Balancing%20Machine%20Operations.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="MOP%20for%20Balancing%20Machine%20Operations.pdf" download>Download</a></div>
         </article>
-        <article class="document" data-search="preventive maintenance inspection report service">
-          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Preventive Maintenance Report</h3><p>Inspection and maintenance records for the equipment.</p><span class="doc-category">Maintenance</span></div></div>
-          <div class="doc-actions"><a class="action primary" href="Preventive%20Maintenance%20Inspection%20Report.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="Preventive%20Maintenance%20Inspection%20Report.pdf" download>Download</a></div>
-        </article>
         <article class="document" data-search="risk assessment balancing work safety hazards">
-          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Risk Assessment — Balancing Work</h3><p>Safety considerations and risk assessment for balancing work.</p><span class="doc-category">Health &amp; safety</span></div></div>
+          <div class="doc-top"><span class="pdf-icon" aria-hidden="true">PDF</span><div class="doc-copy"><h3>Risk Assessment — Balancing Work</h3><p>Safety considerations and risk assessment for balancing operations.</p><span class="doc-category">Safety document</span></div></div>
           <div class="doc-actions"><a class="action primary" href="RA%20-Balancing%20Work.pdf" target="_blank" rel="noopener">View PDF <span aria-hidden="true">↗</span></a><a class="action" href="RA%20-Balancing%20Work.pdf" download>Download</a></div>
         </article>
         <p class="empty-state" id="empty-state">No documents match that search. Try another keyword.</p>
       </div>
-      <aside class="notice"><strong>Using these documents:</strong> Always follow your organization’s approved procedures and site safety requirements. Keep this page and its PDF files together in the repository so the document links continue to work.</aside>
+      <aside class="notice"><strong>Using these documents:</strong> Always follow your organization’s approved procedures and site safety requirements. Keep this page and its PDF files together in the project repository.</aside>
     </section>
   </main>
 
-  <footer class="footer"><div class="footer-inner"><span>CEMB Balancing Machine · Technical Document Center</span><a href="https://github.com/Abdul-HSE01/Balance-Machine-CEMB-">View project repository</a></div></footer>
+  <footer class="footer"><div class="footer-inner"><span>CEMB Balancing Machine · Technical Document Center</span><a href="https://github.com/Abdul-HSE01/Balance-Machine-CEMB-">View project repository ↗</a></div></footer>
   <script>
     const search = document.getElementById('document-search');
     const cards = [...document.querySelectorAll('.document')];
